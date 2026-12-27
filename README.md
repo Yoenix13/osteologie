@@ -4,7 +4,7 @@ Page d'étude interactive des os du corps humain, en français, anglais et arabe
 
 **Ouvrir la page : https://yoenix13.github.io/osteologie/**
 
-Support d'étude réalisé par des étudiants. Il ne remplace pas le cours.
+Créé par **YOENIXLabs**. Support d'étude réalisé par des étudiants. Il ne remplace pas le cours.
 
 ## Modifier
 
