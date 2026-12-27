@@ -65,7 +65,22 @@ for r,(rid,rn,ids) in enumerate(REG):
         if t in('sternum','carpe','coxal','tarse','atlas'):
             for n,ks,_ in g['groups']: nm=lab(n); nm=['Corps du sternum','Body of sternum','جسم القص'] if n=='Corps' else nm; ent.append(dict(t=t,r=r,n=nm,k=ks,a=ks+[x for k in ks for x in twin(k)],whole=0))
 blob=open(R+'/geo.bin','rb').read(); data=dict(obj=[dict(o,n=names[o['k']]) for o in G['obj']],topics=topics,ent=ent,reg=[dict(id=a,n=b,c=spec.C[i],s=srgb(spec.C[i])) for i,(a,b,_) in enumerate(REG)])
-h=open(R+'/app.html',encoding='utf8').read(); js=json.dumps(data,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
-h=h.replace('/*DATA*/null',lambda m:js) if False else h.replace('/*DATA*/null',js).replace('/*GEO*/',base64.b64encode(gzip.compress(blob,9)).decode())
-out=R+'/../../index.html'; open(out,'w',encoding='utf8').write(h); left=[names[k][0] for k in keys if not any(k in t['act']+t['tw'] for t in topics)]
+# ---- real x-rays: rx/rx.json + rx/<id>.webp (full) + rx/<id>_t.webp (thumbnail)
+RXJ=json.load(open(R+'/rx/rx.json',encoding='utf8')) if os.path.exists(R+'/rx/rx.json') else []; uri=lambda f:'data:image/webp;base64,'+base64.b64encode(open(f,'rb').read()).decode()
+tids={t['id'] for t in topics}; enames={(e['t'],e['n'][0]) for e in ent}
+for r in RXJ:
+    assert r['by'] and r['lic'],('missing credit',r['id'])
+    r['th']=uri(f"{R}/rx/{r['id']}_t.webp"); r['src']=f"rx/{r['id']}.webp"
+    for q in r['p']:
+        t,_,n=q[0].partition(':'); assert t in tids and (not n or (t,n) in enames),(r['id'],q)
+        assert 0<q[1]<100 and 0<q[2]<100,(r['id'],q)
+app=open(R+'/app.html',encoding='utf8').read(); g64=base64.b64encode(gzip.compress(blob,9)).decode(); SITE=R+'/../..'
+def page(out,rx):
+    js=json.dumps(dict(data,rx=rx),ensure_ascii=False,separators=(',',':')).replace('</','<\\/'); open(out,'w',encoding='utf8').write(app.replace('/*DATA*/null',js).replace('/*GEO*/',g64))
+out=SITE+'/index.html'; page(out,RXJ)                      # online: large x-rays load when opened
+os.makedirs(SITE+'/rx',exist_ok=True)
+for r in RXJ: open(f"{SITE}/{r['src']}",'wb').write(open(f"{R}/{r['src']}",'rb').read())
+OFF=SITE+'/../Osteologie_Etude.html'                       # offline: one file with everything inside
+if len(sys.argv)>1 and sys.argv[1]=='offline': page(OFF,[dict(r,src=uri(f"{R}/{r['src']}")) for r in RXJ]); print('offline',os.path.getsize(OFF)//1024,'KB')
+left=[names[k][0] for k in keys if not any(k in t['act']+t['tw'] for t in topics)]
 print('page',os.path.getsize(out)//1024,'KB; topics',len(topics),'quiz items',len(ent),'; bones outside the topics:',sorted(set(left))); print('no twin:',[t['id'] for t in topics if not t['tw']])

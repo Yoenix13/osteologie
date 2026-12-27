@@ -1,0 +1,1062 @@
+[
+ {
+  "id": "skull_f",
+  "v": [
+   "Crâne de face",
+   "Skull, front view",
+   "الجمجمة، منظر أمامي"
+  ],
+  "p": [
+   [
+    "frontal",
+    50,
+    25
+   ],
+   [
+    "parietal",
+    87,
+    27
+   ],
+   [
+    "sphenoide",
+    32,
+    53
+   ],
+   [
+    "ethmoide",
+    46,
+    58
+   ],
+   [
+    "temporal",
+    24,
+    61
+   ],
+   [
+    "maxillaire",
+    56,
+    77
+   ],
+   [
+    "mandibule",
+    30,
+    85
+   ]
+  ],
+  "by": "Ptrump16",
+  "lic": "CC BY-SA 4.0",
+  "sv": [
+   "Face",
+   "Front",
+   "أمامية"
+  ],
+  "w": 1028,
+  "h": 1137,
+  "url": "https://commons.wikimedia.org/wiki/File:Paranasal_sinuses_radiograph_occipitofrontal.jpg"
+ },
+ {
+  "id": "skull_l",
+  "v": [
+   "Crâne de profil",
+   "Skull, side view",
+   "الجمجمة، منظر جانبي"
+  ],
+  "p": [
+   [
+    "frontal",
+    66.0,
+    14.0
+   ],
+   [
+    "temporal",
+    28.0,
+    64.5
+   ],
+   [
+    "occipital",
+    8.0,
+    76.9
+   ],
+   [
+    "sphenoide",
+    45.0,
+    50.5
+   ],
+   [
+    "ethmoide",
+    58.0,
+    46.2
+   ],
+   [
+    "nasal",
+    70.4,
+    38.7
+   ],
+   [
+    "maxillaire",
+    70.0,
+    74.2
+   ],
+   [
+    "mandibule",
+    55.0,
+    94.6
+   ],
+   [
+    "atlas:Atlas",
+    18.0,
+    85.5
+   ]
+  ],
+  "by": "Ptrump16",
+  "lic": "CC BY-SA 4.0",
+  "sv": [
+   "Profil",
+   "Side",
+   "جانبية"
+  ],
+  "w": 960,
+  "h": 760,
+  "url": "https://commons.wikimedia.org/wiki/File:Paranasal_sinuses_radiograph_lateral_projection.jpg"
+ },
+ {
+  "id": "skull_w",
+  "v": [
+   "Sinus, incidence de Waters",
+   "Sinuses, Waters view",
+   "الجيوب الأنفية، منظر ووترز"
+  ],
+  "p": [
+   [
+    "zygomatique",
+    27,
+    62
+   ],
+   [
+    "maxillaire",
+    38,
+    65
+   ],
+   [
+    "nasal",
+    51.5,
+    41.5
+   ],
+   [
+    "frontal",
+    50,
+    30
+   ]
+  ],
+  "by": "Ptrump16",
+  "lic": "CC BY-SA 4.0",
+  "sv": [
+   "Waters",
+   "Waters",
+   "ووترز"
+  ],
+  "w": 1033,
+  "h": 884,
+  "url": "https://commons.wikimedia.org/wiki/File:Paranasal_sinuses_radiograph_occipitomental.jpg"
+ },
+ {
+  "id": "opg",
+  "v": [
+   "Panoramique dentaire",
+   "Panoramic view of the jaws",
+   "صورة بانورامية للفكين"
+  ],
+  "p": [
+   [
+    "mandibule",
+    18,
+    60
+   ],
+   [
+    "maxillaire",
+    50,
+    38
+   ]
+  ],
+  "by": "Roquex",
+  "lic": "CC0",
+  "sv": [
+   "Panoramique",
+   "Panoramic",
+   "بانورامية"
+  ],
+  "w": 1280,
+  "h": 662,
+  "url": "https://commons.wikimedia.org/wiki/File:Idealpano.png"
+ },
+ {
+  "id": "c_lat",
+  "v": [
+   "Rachis cervical de profil",
+   "Cervical spine, side view",
+   "العمود العنقي، منظر جانبي"
+  ],
+  "p": [
+   [
+    "cervicales",
+    31.5,
+    44
+   ],
+   [
+    "atlas:Atlas",
+    55,
+    21.5
+   ],
+   [
+    "atlas:Axis",
+    34,
+    25
+   ],
+   [
+    "occipital",
+    70,
+    18
+   ]
+  ],
+  "by": "UC San Diego Health, Department of Radiology",
+  "lic": "Public domain",
+  "sv": [
+   "Profil",
+   "Side",
+   "جانبية"
+  ],
+  "w": 825,
+  "h": 1300,
+  "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_the_cervical_spine_of_a_20_year_old_male_-_lateral.jpg"
+ },
+ {
+  "id": "c_ap",
+  "v": [
+   "Rachis cervical de face",
+   "Cervical spine, front view",
+   "العمود العنقي، منظر أمامي"
+  ],
+  "p": [
+   [
+    "cervicales",
+    50,
+    43
+   ],
+   [
+    "thoraciques",
+    50,
+    80
+   ]
+  ],
+  "by": "UC San Diego Health, Department of Radiology",
+  "lic": "Public domain",
+  "sv": [
+   "Face",
+   "Front",
+   "أمامية"
+  ],
+  "w": 832,
+  "h": 1300,
+  "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_the_cervical_spine_of_a_20_year_old_male_-_anteroposterior.jpg"
+ },
+ {
+  "id": "c_od",
+  "v": [
+   "Atlas et axis, bouche ouverte",
+   "Atlas and axis, open-mouth view",
+   "الأطلس والمحور، والفم مفتوح"
+  ],
+  "p": [
+   [
+    "atlas:Atlas",
+    31,
+    37
+   ],
+   [
+    "atlas:Axis",
+    43,
+    45
+   ],
+   [
+    "mandibule",
+    88,
+    83
+   ]
+  ],
+  "by": "UC San Diego Health, Department of Radiology",
+  "lic": "Public domain",
+  "sv": [
+   "Bouche ouverte",
+   "Open mouth",
+   "الفم مفتوح"
+  ],
+  "w": 1300,
+  "h": 1126,
+  "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_the_cervical_spine_of_a_20_year_old_male_-_odontoid.jpg"
+ },
+ {
+  "id": "chest_pa",
+  "v": [
+   "Thorax de face",
+   "Chest, front view",
+   "الصدر، منظر أمامي"
+  ],
+  "p": [
+   [
+    "cotes",
+    80,
+    43
+   ],
+   [
+    "clavicule",
+    8,
+    11.3
+   ],
+   [
+    "scapula",
+    5.5,
+    18
+   ],
+   [
+    "thoraciques",
+    49,
+    56
+   ]
+  ],
+  "by": "Mikael Häggström",
+  "lic": "CC0",
+  "sv": [
+   "Face",
+   "Front",
+   "أمامية"
+  ],
+  "w": 1136,
+  "h": 1300,
+  "url": "https://commons.wikimedia.org/wiki/File:Normal_posteroanterior_%28PA%29_chest_radiograph_%28X-ray%29.jpg"
+ },
+ {
+  "id": "chest_l",
+  "v": [
+   "Thorax de profil",
+   "Chest, side view",
+   "الصدر، منظر جانبي"
+  ],
+  "p": [
+   [
+    "sternum",
+    15.5,
+    50
+   ],
+   [
+    "thoraciques",
+    75.5,
+    56
+   ]
+  ],
+  "by": "Mikael Häggström",
+  "lic": "CC0",
+  "sv": [
+   "Profil",
+   "Side",
+   "جانبية"
+  ],
+  "w": 938,
+  "h": 1300,
+  "url": "https://commons.wikimedia.org/wiki/File:Normal_lateral_chest_radiograph_%28X-ray%29.jpg"
+ },
+ {
+  "id": "l_ap",
+  "v": [
+   "Rachis lombaire de face",
+   "Lumbar spine, front view",
+   "العمود القطني، منظر أمامي"
+  ],
+  "p": [
+   [
+    "lombaires",
+    48.0,
+    44.6
+   ],
+   [
+    "sacrum",
+    51.0,
+    73.6
+   ],
+   [
+    "coxal:Ilion",
+    70.4,
+    64.2
+   ]
+  ],
+  "by": "FitBro",
+  "lic": "CC BY-SA 4.0",
+  "sv": [
+   "Face",
+   "Front",
+   "أمامية"
+  ],
+  "w": 1110,
+  "h": 1300,
+  "url": "https://commons.wikimedia.org/wiki/File:AP_lumbar_xray.jpg"
+ },
+ {
+  "id": "l_lat",
+  "v": [
+   "Rachis lombaire de profil",
+   "Lumbar spine, side view",
+   "العمود القطني، منظر جانبي"
+  ],
+  "p": [
+   [
+    "lombaires",
+    55.9,
+    46.8
+   ]
+  ],
+  "by": "FitBro",
+  "lic": "CC BY-SA 4.0",
+  "sv": [
+   "Profil",
+   "Side",
+   "جانبية"
+  ],
+  "w": 1002,
+  "h": 1300,
+  "url": "https://commons.wikimedia.org/wiki/File:Lateral_lumbar_x_ray.jpg"
+ },
+ {
+  "id": "pelvis",
+  "v": [
+   "Bassin de face",
+   "Pelvis, front view",
+   "الحوض، منظر أمامي"
+  ],
+  "p": [
+   [
+    "coxal:Ilion",
+    20,
+    20
+   ],
+   [
+    "coxal:Ischion",
+    31.5,
+    87
+   ],
+   [
+    "coxal:Pubis",
+    46,
+    84
+   ],
+   [
+    "sacrum",
+    50,
+    38
+   ],
+   [
+    "lombaires",
+    53,
+    12
+   ],
+   [
+    "femur",
+    10,
+    83
+   ]
+  ],
+  "by": "UC San Diego Health, Department of Radiology",
+  "lic": "Public domain",
+  "sv": [
+   "Bassin",
+   "Pelvis",
+   "الحوض"
+  ],
+  "w": 1280,
+  "h": 997,
+  "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_the_pelvis_of_an_18_year_old_male_-_case_1_-_anteroposterior.jpg"
+ },
+ {
+  "id": "sh_ap",
+  "v": [
+   "Épaule de face",
+   "Shoulder, front view",
+   "الكتف، منظر أمامي"
+  ],
+  "p": [
+   [
+    "scapula",
+    74,
+    22
+   ],
+   [
+    "humerus",
+    45,
+    52
+   ]
+  ],
+  "by": "Mikael Häggström",
+  "lic": "CC0",
+  "sv": [
+   "Épaule, face",
+   "Shoulder, front",
+   "الكتف، أمامية"
+  ],
+  "w": 862,
+  "h": 1300,
+  "url": "https://commons.wikimedia.org/wiki/File:Anteroposterior_glenoid_%28Grashey_view%29_X-ray_of_a_normal_shoulder.jpg"
+ },
+ {
+  "id": "sh_y",
+  "v": [
+   "Épaule, incidence en Y",
+   "Shoulder, Y view",
+   "الكتف، منظر Y"
+  ],
+  "p": [
+   [
+    "scapula",
+    53,
+    55
+   ],
+   [
+    "clavicule",
+    50.5,
+    12.5
+   ],
+   [
+    "humerus",
+    41,
+    72
+   ],
+   [
+    "cotes",
+    83,
+    50
+   ]
+  ],
+  "by": "Mikael Häggström",
+  "lic": "CC0",
+  "sv": [
+   "Épaule, Y",
+   "Shoulder, Y",
+   "الكتف، Y"
+  ],
+  "w": 886,
+  "h": 1300,
+  "url": "https://commons.wikimedia.org/wiki/File:Y-projection_X-ray_of_a_normal_shoulder.jpg"
+ },
+ {
+  "id": "hand",
+  "v": [
+   "Main de face",
+   "Hand, front view",
+   "اليد، منظر أمامي"
+  ],
+  "p": [
+   [
+    "phalanges_main",
+    45,
+    31
+   ],
+   [
+    "metacarpe",
+    31,
+    58
+   ],
+   [
+    "carpe:Capitatum",
+    37,
+    77
+   ],
+   [
+    "radius",
+    42,
+    94
+   ],
+   [
+    "ulna",
+    24,
+    94
+   ]
+  ],
+  "by": "Mikael Häggström",
+  "lic": "CC0",
+  "sv": [
+   "Main",
+   "Hand",
+   "اليد"
+  ],
+  "w": 915,
+  "h": 1300,
+  "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_normal_hand_by_dorsoplantar_projection.jpg"
+ },
+ {
+  "id": "wrist",
+  "v": [
+   "Poignet de face",
+   "Wrist, front view",
+   "المعصم، منظر أمامي"
+  ],
+  "p": [
+   [
+    "carpe:Scaphoïde",
+    70,
+    38
+   ],
+   [
+    "carpe:Lunatum",
+    49,
+    49
+   ],
+   [
+    "carpe:Triquétrum",
+    36,
+    44
+   ],
+   [
+    "carpe:Trapèze",
+    84,
+    28
+   ],
+   [
+    "carpe:Trapézoïde",
+    69,
+    25
+   ],
+   [
+    "carpe:Capitatum",
+    55,
+    32
+   ],
+   [
+    "carpe:Hamatum",
+    38,
+    26
+   ],
+   [
+    "radius",
+    68,
+    72
+   ],
+   [
+    "ulna",
+    28,
+    72
+   ],
+   [
+    "metacarpe",
+    57,
+    8
+   ]
+  ],
+  "by": "Mikael Häggström",
+  "lic": "CC0",
+  "sv": [
+   "Poignet",
+   "Wrist",
+   "المعصم"
+  ],
+  "w": 690,
+  "h": 980,
+  "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_normal_wrist_by_dorsoplantar_projection_%28crop%29.jpg"
+ },
+ {
+  "id": "el_ap",
+  "v": [
+   "Coude de face",
+   "Elbow, front view",
+   "المرفق، منظر أمامي"
+  ],
+  "p": [
+   [
+    "humerus",
+    52,
+    18
+   ],
+   [
+    "ulna",
+    37,
+    62
+   ],
+   [
+    "radius",
+    54,
+    66
+   ]
+  ],
+  "by": "Mikael Häggström",
+  "lic": "CC0",
+  "sv": [
+   "Coude, face",
+   "Elbow, front",
+   "المرفق، أمامية"
+  ],
+  "w": 849,
+  "h": 1138,
+  "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_normal_elbow_by_anteroposterior_projection.jpg"
+ },
+ {
+  "id": "el_lat",
+  "v": [
+   "Coude de profil",
+   "Elbow, side view",
+   "المرفق، منظر جانبي"
+  ],
+  "p": [
+   [
+    "humerus",
+    75,
+    30
+   ],
+   [
+    "radius",
+    35,
+    74
+   ],
+   [
+    "ulna",
+    55,
+    86
+   ]
+  ],
+  "by": "Mikael Häggström",
+  "lic": "CC0",
+  "sv": [
+   "Coude, profil",
+   "Elbow, side",
+   "المرفق، جانبية"
+  ],
+  "w": 960,
+  "h": 975,
+  "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_normal_elbow_by_lateral_projection.jpg"
+ },
+ {
+  "id": "hip",
+  "v": [
+   "Hanche de face",
+   "Hip, front view",
+   "الورك، منظر أمامي"
+  ],
+  "p": [
+   [
+    "femur",
+    24,
+    62
+   ],
+   [
+    "coxal:Ilion",
+    52,
+    3.5
+   ],
+   [
+    "coxal:Ischion",
+    67,
+    55
+   ],
+   [
+    "coxal:Pubis",
+    90,
+    42
+   ]
+  ],
+  "by": "Mikael Häggström",
+  "lic": "CC0",
+  "sv": [
+   "Hanche",
+   "Hip",
+   "الورك"
+  ],
+  "w": 960,
+  "h": 814,
+  "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_a_normal_hip.jpg"
+ },
+ {
+  "id": "knee_ap",
+  "v": [
+   "Genou de face",
+   "Knee, front view",
+   "الركبة، منظر أمامي"
+  ],
+  "p": [
+   [
+    "femur",
+    45,
+    14
+   ],
+   [
+    "patella",
+    48,
+    30
+   ],
+   [
+    "tibia",
+    48,
+    70
+   ],
+   [
+    "fibula",
+    15.5,
+    70
+   ]
+  ],
+  "by": "Mikael Häggström",
+  "lic": "CC0",
+  "sv": [
+   "Genou, face",
+   "Knee, front",
+   "الركبة، أمامية"
+  ],
+  "w": 725,
+  "h": 1300,
+  "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_a_normal_knee_by_anteroposterior_projection.jpg"
+ },
+ {
+  "id": "knee_l",
+  "v": [
+   "Genou de profil",
+   "Knee, side view",
+   "الركبة، منظر جانبي"
+  ],
+  "p": [
+   [
+    "patella",
+    16,
+    36
+   ],
+   [
+    "femur",
+    55,
+    20
+   ],
+   [
+    "tibia",
+    60,
+    70
+   ],
+   [
+    "fibula",
+    87,
+    73
+   ]
+  ],
+  "by": "Mikael Häggström",
+  "lic": "CC0",
+  "sv": [
+   "Genou, profil",
+   "Knee, side",
+   "الركبة، جانبية"
+  ],
+  "w": 760,
+  "h": 1300,
+  "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_a_normal_knee_by_lateral_projection.jpg"
+ },
+ {
+  "id": "ankle_f",
+  "v": [
+   "Cheville de face",
+   "Ankle, front view",
+   "الكاحل، منظر أمامي"
+  ],
+  "p": [
+   [
+    "tibia",
+    42,
+    35
+   ],
+   [
+    "fibula",
+    71.5,
+    35
+   ],
+   [
+    "tarse:Talus",
+    48,
+    73
+   ]
+  ],
+  "by": "Mikael Häggström",
+  "lic": "CC0",
+  "sv": [
+   "Cheville, face",
+   "Ankle, front",
+   "الكاحل، أمامية"
+  ],
+  "w": 580,
+  "h": 1300,
+  "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_normal_ankle_-_frontal.jpg"
+ },
+ {
+  "id": "ankle_l",
+  "v": [
+   "Cheville de profil",
+   "Ankle, side view",
+   "الكاحل، منظر جانبي"
+  ],
+  "p": [
+   [
+    "tibia",
+    42,
+    25
+   ],
+   [
+    "tarse:Talus",
+    43,
+    57
+   ],
+   [
+    "tarse:Calcanéus",
+    65,
+    72
+   ]
+  ],
+  "by": "Mikael Häggström",
+  "lic": "CC0",
+  "sv": [
+   "Cheville, profil",
+   "Ankle, side",
+   "الكاحل، جانبية"
+  ],
+  "w": 722,
+  "h": 1300,
+  "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_normal_ankle_-_lateral.jpg"
+ },
+ {
+  "id": "foot_l",
+  "v": [
+   "Pied de profil",
+   "Foot, side view",
+   "القدم، منظر جانبي"
+  ],
+  "p": [
+   [
+    "tarse:Talus",
+    75.0,
+    45.5
+   ],
+   [
+    "tarse:Calcanéus",
+    83.0,
+    71.7
+   ],
+   [
+    "tarse:Naviculaire",
+    59.5,
+    57.1
+   ],
+   [
+    "tarse:Cuboïde",
+    63.0,
+    73.8
+   ],
+   [
+    "metatarse",
+    38.0,
+    65.4
+   ],
+   [
+    "phalanges_pied",
+    20.0,
+    78.0
+   ],
+   [
+    "tibia",
+    75.0,
+    14.1
+   ]
+  ],
+  "by": "Mikael Häggström",
+  "lic": "CC0",
+  "sv": [
+   "Pied, profil",
+   "Foot, side",
+   "القدم، جانبية"
+  ],
+  "w": 1280,
+  "h": 612,
+  "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_normal_right_foot_by_lateral_projection.jpg"
+ },
+ {
+  "id": "patella",
+  "v": [
+   "Patella, vue axiale",
+   "Patella, axial view",
+   "الرضفة، منظر محوري"
+  ],
+  "p": [
+   [
+    "patella",
+    50,
+    37
+   ],
+   [
+    "femur",
+    26,
+    75
+   ]
+  ],
+  "by": "Mikael Häggström",
+  "lic": "CC0",
+  "sv": [
+   "Axiale",
+   "Axial",
+   "محورية"
+  ],
+  "w": 684,
+  "h": 433,
+  "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_a_normal_patella.jpg"
+ },
+ {
+  "id": "foot_d",
+  "v": [
+   "Pied de dessus",
+   "Foot, top view",
+   "القدم، منظر علوي"
+  ],
+  "p": [
+   [
+    "phalanges_pied",
+    22,
+    17
+   ],
+   [
+    "metatarse",
+    25,
+    38
+   ],
+   [
+    "tarse:Cunéiforme médial",
+    31,
+    58
+   ],
+   [
+    "tarse:Naviculaire",
+    31,
+    69
+   ],
+   [
+    "tarse:Cuboïde",
+    63,
+    68
+   ],
+   [
+    "tarse:Talus",
+    36,
+    79
+   ],
+   [
+    "tarse:Calcanéus",
+    60,
+    80
+   ]
+  ],
+  "by": "Mikael Häggström",
+  "lic": "CC0",
+  "sv": [
+   "Pied, dessus",
+   "Foot, top",
+   "القدم، علوية"
+  ],
+  "w": 567,
+  "h": 1300,
+  "url": "https://commons.wikimedia.org/wiki/File:X-ray_of_normal_right_foot_by_dorsoplantar_projection.jpg"
+ }
+]
